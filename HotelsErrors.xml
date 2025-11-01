@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- (1) Root element should be <Hotels>, but is <Hotel> -->
+<Hotel>
+
+  <!-- (5) Two Name elements in one hotel -->
+  <!-- (2) Missing NearestAirport -->
+  <Hotel>
+    <Name>Hyatt Regency Phoenix</Name>
+    <Name>Hyatt Phoenix Duplicate Name</Name>
+    <Phone>602-252-1234</Phone>
+    <Address>
+      <Number>122</Number>
+      <Street>N 2nd St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- (3) Missing a Phone element -->
+  <Hotel Rating="4.1">
+    <Name>Sheraton Grand Seattle</Name>
+    <Address NearestAirport="SEA">
+      <Number>1400</Number>
+      <Street>6th Ave</Street>
+      <City>Seattle</City>
+      <State>WA</State>
+      <Zip>98101</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- (4) Address element has NO closing tag -->
+  <Hotel>
+    <Name>Hilton Austin</Name>
+    <Phone>512-482-8000</Phone>
+    <Address NearestAirport="AUS">
+      <Number>500</Number>
+      <Street>E 4th St</Street>
+      <City>Austin</City>
+      <State>TX</State>
+      <Zip>78701</Zip>
+    <!-- Missing </Address> closing tag -->
+  </Hotel>
+
+</Hotel>

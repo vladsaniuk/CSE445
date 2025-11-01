@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotels>
+  <!-- Sample from the assignment diagram -->
+  <Hotel Rating="4.2">
+    <Name>Westin</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>11</Number>
+      <Street>E. 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.6">
+    <Name>New York Marriott Marquis</Name>
+    <Phone>212-398-1900</Phone>
+    <Address NearestAirport="JFK">
+      <Number>1535</Number>
+      <Street>Broadway</Street>
+      <City>New York</City>
+      <State>NY</State>
+      <Zip>10036</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Hyatt Regency San Francisco</Name>
+    <Phone>415-788-1234</Phone>
+    <Address NearestAirport="SFO">
+      <Number>5</Number>
+      <Street>Embarcadero Center</Street>
+      <City>San Francisco</City>
+      <State>CA</State>
+      <Zip>94111</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.4">
+    <Name>Hilton Chicago</Name>
+    <Phone>312-922-4400</Phone>
+    <Address NearestAirport="ORD">
+      <Number>720</Number>
+      <Street>S Michigan Ave</Street>
+      <City>Chicago</City>
+      <State>IL</State>
+      <Zip>60605</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Sheraton Boston Hotel</Name>
+    <Phone>617-236-2000</Phone>
+    <Address NearestAirport="Logan">
+      <Number>39</Number>
+      <Street>Dalton St</Street>
+      <City>Boston</City>
+      <State>MA</State>
+      <Zip>02199</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.5">
+    <Name>Fairmont Austin</Name>
+    <Phone>512-600-2000</Phone>
+    <Phone>800-441-1414</Phone>
+    <Address NearestAirport="AUS">
+      <Number>101</Number>
+      <Street>Red River St</Street>
+      <City>Austin</City>
+      <State>TX</State>
+      <Zip>78701</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Four Seasons Hotel Seattle</Name>
+    <Phone>206-749-7000</Phone>
+    <Address NearestAirport="SEA">
+      <Number>99</Number>
+      <Street>Union St</Street>
+      <City>Seattle</City>
+      <State>WA</State>
+      <Zip>98101</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.3">
+    <Name>Omni Dallas Hotel</Name>
+    <Phone>214-744-6664</Phone>
+    <Address NearestAirport="DFW">
+      <Number>555</Number>
+      <Street>S Lamar St</Street>
+      <City>Dallas</City>
+      <State>TX</State>
+      <Zip>75202</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>The Ritz-Carlton, Los Angeles</Name>
+    <Phone>213-743-8800</Phone>
+    <Address NearestAirport="LAX">
+      <Number>900</Number>
+      <Street>W Olympic Blvd</Street>
+      <City>Los Angeles</City>
+      <State>CA</State>
+      <Zip>90015</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.1">
+    <Name>The Drake, Chicago</Name>
+    <Phone>312-787-2200</Phone>
+    <Address NearestAirport="ORD">
+      <Number>140</Number>
+      <Street>E Walton Pl</Street>
+      <City>Chicago</City>
+      <State>IL</State>
+      <Zip>60611</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>The Roosevelt New Orleans</Name>
+    <Phone>504-648-1200</Phone>
+    <Address NearestAirport="MSY">
+      <Number>130</Number>
+      <Street>Roosevelt Way</Street>
+      <City>New Orleans</City>
+      <State>LA</State>
+      <Zip>70112</Zip>
+    </Address>
+  </Hotel>
+</Hotels>
